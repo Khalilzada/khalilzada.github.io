@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Insights &amp; Blog | Polad Khalilzade – EOR &amp; Polymer Flooding</title>
+<meta name="description" content="Articles, opinions and technical notes by Polad Khalilzade on Enhanced Oil Recovery (EOR), polymer flooding, oil &amp; gas and energy.">
+<style>
+:root{--bg:#06121f;--bg2:#0a1c2e;--card:#0f243a;--line:#1d3a57;--txt:#e6eef7;--mut:#93a9bf;--acc:#ff7a1a;--acc2:#19c2a0;--blue:#3aa0ff}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));z-index:200}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(6,18,31,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{font-weight:800;font-size:1.2rem;display:flex;align-items:center;gap:10px}
+.logo i{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--acc),#ffb347);display:grid;place-items:center;font-style:normal;color:#06121f;font-size:.95rem}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:40px;font-weight:700;transition:.3s;border:2px solid transparent;cursor:pointer;font:inherit;font-weight:700;font-size:.93rem}
+.btn-p{background:var(--acc);color:#1a0d02}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(255,122,26,.9)}
+.btn-o{border-color:var(--line);color:var(--txt);background:transparent}
+.btn-o:hover{border-color:var(--acc2);color:var(--acc2)}
+.navr{display:flex;gap:10px}
+/* header */
+header{padding:150px 0 60px;position:relative;overflow:hidden}
+#bgc{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
+header:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 60% 30%,transparent 0,var(--bg) 75%);pointer-events:none}
+header .wrap{position:relative;z-index:2}
+.eyebrow{color:var(--acc);font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.eyebrow:before{content:"";width:28px;height:2px;background:var(--acc)}
+h1.t{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.1;margin-bottom:16px;letter-spacing:-.02em}
+.grad{background:linear-gradient(90deg,var(--acc),#ffc15e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mut);max-width:700px;font-size:1.08rem}
+/* toolbar */
+.bar{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-top:34px}
+.filters{display:flex;gap:10px;flex-wrap:wrap}
+.filters button{background:var(--card);border:1px solid var(--line);color:var(--mut);padding:8px 18px;border-radius:30px;cursor:pointer;font:inherit;font-size:.88rem;transition:.2s}
+.filters button:hover{color:var(--txt);border-color:var(--acc)}
+.filters button.on{background:var(--acc);color:#1a0d02;border-color:var(--acc);font-weight:700}
+.search{position:relative}
+.search input{background:var(--card);border:1px solid var(--line);color:var(--txt);padding:10px 16px 10px 38px;border-radius:30px;font:inherit;font-size:.9rem;width:240px;max-width:100%}
+.search input:focus{outline:none;border-color:var(--acc)}
+.search span{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--mut)}
+/* featured + grid */
+main{padding-bottom:90px}
+.feat{display:grid;grid-template-columns:1.1fr 1fr;background:var(--card);border:1px solid var(--line);border-radius:26px;overflow:hidden;cursor:pointer;transition:.35s;margin-top:30px;text-align:left;color:inherit;font:inherit;width:100%;padding:0}
+.feat:hover{border-color:var(--acc);transform:translateY(-4px);box-shadow:0 30px 60px -30px rgba(255,122,26,.5)}
+.feat .cover{height:auto;min-height:300px;font-size:6rem}
+.feat .pb{padding:40px}
+.feat h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.2;margin:10px 0 14px}
+.tag{display:inline-block;background:rgba(255,122,26,.15);color:var(--acc);font-size:.7rem;font-weight:800;letter-spacing:.12em;padding:4px 10px;border-radius:20px;margin-right:8px}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
+.post{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;cursor:pointer;transition:.35s;display:flex;flex-direction:column;text-align:left;color:inherit;font:inherit;padding:0;opacity:0;transform:translateY(30px)}
+.post.in{opacity:1;transform:none}
+.post:hover,.feat:hover{border-color:var(--acc)}
+.post:hover{transform:translateY(-6px);box-shadow:0 24px 50px -25px rgba(255,122,26,.5)}
+.post:focus-visible,.feat:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.cover{height:150px;display:grid;place-items:center;font-size:3.2rem;overflow:hidden;position:relative}
+.cover img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.cover .em{transition:.5s}
+.post:hover .cover .em,.feat:hover .cover .em{transform:scale(1.2) rotate(-6deg)}
+.pb{padding:22px;display:flex;flex-direction:column;flex:1}
+.cat{font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--acc2)}
+.post h3{font-size:1.12rem;margin:8px 0 10px;line-height:1.3}
+.pb p{color:var(--mut);font-size:.94rem;flex:1}
+.meta{display:flex;justify-content:space-between;color:var(--mut);font-size:.8rem;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line)}
+.meta b{color:var(--acc)}
+.empty{color:var(--mut);margin-top:40px;text-align:center}
+.more{text-align:center;margin-top:34px}
+/* cta */
+.cta{margin-top:70px;background:linear-gradient(120deg,rgba(255,122,26,.14),rgba(25,194,160,.1));border:1px solid var(--line);border-radius:26px;padding:40px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.cta h3{font-size:1.5rem;margin-bottom:6px}
+.cta p{color:var(--mut)}
+/* reader */
+#reader{position:fixed;inset:0;z-index:300;background:rgba(3,9,16,.85);backdrop-filter:blur(8px);display:none;overflow-y:auto;padding:40px 16px}
+#reader.open{display:block;animation:fadeIn .3s}
+@keyframes fadeIn{from{opacity:0}}
+#rprog{position:fixed;top:0;left:0;height:3px;width:0;background:var(--acc2);z-index:302}
+.article{max-width:760px;margin:0 auto;background:var(--bg2);border:1px solid var(--line);border-radius:24px;overflow:hidden;animation:up .45s cubic-bezier(.2,.7,.2,1)}
+@keyframes up{from{transform:translateY(50px)}}
+.article .cover{height:230px;font-size:5.5rem}
+.article .in{padding:34px 42px 40px}
+.article h1{font-size:clamp(1.6rem,3.5vw,2.3rem);line-height:1.2;margin:10px 0 12px}
+.by{color:var(--mut);font-size:.88rem;margin-bottom:26px;display:flex;gap:16px;flex-wrap:wrap}
+.body p{margin-bottom:16px;color:#cfdbe8;font-size:1.04rem}
+.body h2{font-size:1.35rem;margin:30px 0 12px}
+.body ul{margin:0 0 16px 22px;color:#cfdbe8}
+.body li{margin-bottom:6px}
+.body blockquote{border-left:4px solid var(--acc);padding:8px 18px;margin:22px 0;font-style:italic;background:rgba(255,122,26,.07);border-radius:0 12px 12px 0}
+.body a{color:var(--acc);text-decoration:underline}
+.body img{max-width:100%;border-radius:14px;margin:10px 0 18px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px;padding-top:22px;border-top:1px solid var(--line);align-items:center}
+#copied{color:var(--acc2);font-size:.85rem}
+.xbtn{position:fixed;top:18px;right:22px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--txt);font-size:1.3rem;cursor:pointer;z-index:301}
+.navpost{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.navpost button{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;color:var(--txt);text-align:left;cursor:pointer;font:inherit;font-size:.88rem}
+.navpost button:hover{border-color:var(--acc)}
+.navpost small{display:block;color:var(--mut);font-size:.75rem}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mut);font-size:.85rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:960px){.posts{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.feat .cover{min-height:200px}}
+@media(max-width:600px){.posts{grid-template-columns:1fr}.article .in{padding:26px 22px}.feat .pb{padding:26px}.navr .btn-o{display:none}.search input{width:100%}.search{width:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.post{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<nav><div class="wrap">
+ <a href="index.html" class="logo"><i>PK</i>Polad Khalilzade</a>
+ <div class="navr"><a href="index.html" class="btn btn-o">← Home</a><a href="index.html#contact" class="btn btn-p">Contact</a></div>
+</div></nav>
+
+<header>
+ <canvas id="bgc"></canvas>
+ <div class="wrap">
+  <div class="eyebrow">Insights &amp; Blog</div>
+  <h1 class="t">Ideas on <span class="grad">EOR, oil &amp; gas</span><br>and the future of energy</h1>
+  <p class="lead">Articles, opinions and technical notes on polymer flooding, Enhanced Oil Recovery, surface facilities and where our industry is heading.</p>
+  <div class="bar">
+   <div class="filters" id="filters"></div>
+   <label class="search"><span>🔍</span><input id="q" type="search" placeholder="Search articles…" aria-label="Search articles"></label>
+  </div>
+ </div>
+</header>
+
+<main><div class="wrap">
+ <div id="featWrap"></div>
+ <div class="posts" id="posts"></div>
+ <p class="empty" id="empty" hidden>No articles found. New articles are coming soon.</p>
+ <div class="more"><button type="button" class="btn btn-o" id="moreBtn" hidden>Show more articles</button></div>
+ <div class="cta">
+  <div><h3>Have a mature field? Let's talk about EOR.</h3><p>Polymer flooding screening, injection facilities and pilot follow-up.</p></div>
+  <a href="index.html#contact" class="btn btn-p">Get in touch →</a>
+ </div>
+</div></main>
+
+<footer><div class="wrap"><span>© <span id="yr"></span> Polad Khalilzade · EOR &amp; Polymer Flooding Engineer</span><a href="https://www.linkedin.com/in/polad-khalilzade/" target="_blank" rel="noopener">LinkedIn ↗</a></div></footer>
+
+<div id="reader" role="dialog" aria-modal="true" aria-label="Article">
+ <div id="rprog"></div>
+ <button type="button" class="xbtn" id="xbtn" aria-label="Close article">✕</button>
+ <article class="article" id="article"></article>
+</div>
+
+<script src="posts.js"></script>
+<script>
+(function(){
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.getElementById('yr').textContent=new Date().getFullYear();
+const ALL=(window.POSTS||[]).filter(p=>p&&p.title&&p.published!==false).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+const COLORS={'EOR':'linear-gradient(135deg,#ff7a1a,#7a2e00)','Polymer Flooding':'linear-gradient(135deg,#19c2a0,#05433a)','Industry Opinion':'linear-gradient(135deg,#3aa0ff,#0b2a55)','Technical Note':'linear-gradient(135deg,#8b5cf6,#2a1259)','Energy Transition':'linear-gradient(135deg,#22c55e,#0b3a1c)','Science':'linear-gradient(135deg,#f43f5e,#4a0a1a)'};
+const $=id=>document.getElementById(id);
+const grid=$('posts'),fl=$('filters'),featW=$('featWrap'),empty=$('empty'),more=$('moreBtn'),reader=$('reader'),art=$('article'),q=$('q');
+let cat='All',shown=9,term='',current=[];
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const slug=p=>p.id||String(p.title).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const fmt=d=>{const x=new Date(d);return isNaN(x)?esc(d):x.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})};
+const mins=t=>Math.max(1,Math.round(String(t||'').trim().split(/\s+/).length/200));
+const bg=p=>COLORS[p.category]||'linear-gradient(135deg,#1d3a57,#06121f)';
+const cover=p=>'<div class="cover" style="background:'+bg(p)+'">'+(p.image?'<img src="'+esc(p.image)+'" alt="">':'<span class="em">'+esc(p.icon||'🛢️')+'</span>')+'</div>';
+function inline(s){return esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>').replace(/\[(.+?)\]\((https?:\/\/[^\s)]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>')}
+function md(text){const out=[];String(text||'').trim().split(/\n\s*\n/).forEach(b=>{const L=b.split('\n').map(l=>l.trim()).filter(Boolean);if(!L.length)return;
+ if(L[0].startsWith('## '))out.push('<h2>'+inline(L[0].slice(3))+'</h2>'+(L.length>1?'<p>'+inline(L.slice(1).join(' '))+'</p>':''));
+ else if(L.every(l=>l.startsWith('- ')))out.push('<ul>'+L.map(l=>'<li>'+inline(l.slice(2))+'</li>').join('')+'</ul>');
+ else if(L[0].startsWith('> '))out.push('<blockquote>'+inline(L.map(l=>l.replace(/^>\s?/,'')).join(' '))+'</blockquote>');
+ else if(/^!\[.*\]\(.+\)$/.test(L[0])){const m=L[0].match(/^!\[(.*)\]\((.+)\)$/);out.push('<img src="'+esc(m[2])+'" alt="'+esc(m[1])+'">')}
+ else out.push('<p>'+inline(L.join(' '))+'</p>')});return out.join('')}
+function filters(){const cats=['All',...new Set(ALL.map(p=>p.category).filter(Boolean))];
+ fl.innerHTML=cats.map(c=>'<button type="button" class="'+(c===cat?'on':'')+'" data-c="'+esc(c)+'">'+esc(c)+'</button>').join('')}
+function card(p){return '<button type="button" class="post" data-id="'+esc(slug(p))+'">'+cover(p)+'<div class="pb"><span class="cat">'+esc(p.category||'Article')+'</span><h3>'+esc(p.title)+'</h3><p>'+esc(p.summary||'')+'</p><div class="meta"><span>'+fmt(p.date)+' · '+mins(p.content)+' min</span><b>Read →</b></div></div></button>'}
+function render(){
+ current=ALL.filter(p=>(cat==='All'||p.category===cat)&&(!term||(p.title+' '+(p.summary||'')+' '+(p.content||'')).toLowerCase().includes(term)));
+ empty.hidden=current.length>0;
+ let list=current;
+ if(cat==='All'&&!term&&list.length){const f=list[0];
+  featW.innerHTML='<button type="button" class="feat" data-id="'+esc(slug(f))+'">'+cover(f)+'<div class="pb"><div><span class="tag">LATEST</span><span class="cat">'+esc(f.category||'Article')+'</span></div><h2>'+esc(f.title)+'</h2><p>'+esc(f.summary||'')+'</p><div class="meta"><span>'+fmt(f.date)+' · '+mins(f.content)+' min read</span><b>Read article →</b></div></div></button>';
+  list=list.slice(1)}else featW.innerHTML='';
+ more.hidden=list.length<=shown;
+ grid.innerHTML=list.slice(0,shown).map(card).join('');
+ [...grid.children].forEach((c,i)=>RM?c.classList.add('in'):setTimeout(()=>c.classList.add('in'),60*i+30));
+}
+function open(id){const i=ALL.findIndex(x=>slug(x)===id);if(i<0)return;const p=ALL[i],prev=ALL[i+1],next=ALL[i-1];
+ art.innerHTML=cover(p)+'<div class="in"><span class="cat">'+esc(p.category||'Article')+'</span><h1>'+esc(p.title)+'</h1><div class="by"><span>✍️ Polad Khalilzade</span><span>📅 '+fmt(p.date)+'</span><span>⏱ '+mins(p.content)+' min read</span></div><div class="body">'+md(p.content)+'</div>'+
+ '<div class="tools"><button type="button" class="btn btn-p" id="shareLi">Share on LinkedIn</button><button type="button" class="btn btn-o" id="copyL">Copy link</button><a class="btn btn-o" href="index.html#contact">Discuss this topic</a><span id="copied" aria-live="polite"></span></div>'+
+ '<div class="navpost">'+(prev?'<button type="button" data-go="'+esc(slug(prev))+'"><small>← Older</small>'+esc(prev.title)+'</button>':'<span></span>')+(next?'<button type="button" data-go="'+esc(slug(next))+'" style="text-align:right"><small>Newer →</small>'+esc(next.title)+'</button>':'')+'</div></div>';
+ reader.classList.add('open');reader.scrollTop=0;document.body.style.overflow='hidden';
+ history.replaceState(null,'','#post='+encodeURIComponent(id));document.title=p.title+' | Polad Khalilzade';
+ const url=location.href;
+ $('shareLi').onclick=()=>window.open('https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(url),'_blank','noopener');
+ $('copyL').onclick=()=>{const done=()=>$('copied').textContent='Link copied ✓';if(navigator.clipboard)navigator.clipboard.writeText(url).then(done,()=>$('copied').textContent=url);else $('copied').textContent=url};
+ art.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>open(b.dataset.go)));
+}
+function close(){reader.classList.remove('open');document.body.style.overflow='';history.replaceState(null,'',location.pathname);document.title='Insights & Blog | Polad Khalilzade – EOR & Polymer Flooding'}
+fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;shown=9;filters();render()});
+document.querySelector('main').addEventListener('click',e=>{const b=e.target.closest('.post,.feat');if(b)open(b.dataset.id)});
+more.addEventListener('click',()=>{shown+=9;render()});
+q.addEventListener('input',()=>{term=q.value.trim().toLowerCase();render()});
+$('xbtn').addEventListener('click',close);
+reader.addEventListener('click',e=>{if(e.target===reader)close()});
+reader.addEventListener('scroll',()=>{const h=reader.scrollHeight-reader.clientHeight;$('rprog').style.width=(h>0?reader.scrollTop/h*100:0)+'%'});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&reader.classList.contains('open'))close()});
+addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;$('progress').style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+filters();render();
+if(location.hash.startsWith('#post='))open(decodeURIComponent(location.hash.slice(6)));
+
+// header animation: flowing droplets
+const cv=$('bgc'),cx=cv.getContext('2d');let W,H,P=[];
+function size(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight;P=[];for(let i=0;i<Math.min(120,W/10);i++)P.push({x:Math.random()*W,y:Math.random()*H,v:.4+Math.random(),a:Math.random()*6,o:Math.random()<.35,s:1.5+Math.random()*2})}
+function fr(){cx.clearRect(0,0,W,H);P.forEach(p=>{p.x+=p.v;p.a+=.02;p.y+=Math.sin(p.a)*.4;if(p.x>W+5){p.x=-5;p.y=Math.random()*H}
+ cx.beginPath();cx.arc(p.x,p.y,p.s,0,7);cx.fillStyle=p.o?'rgba(255,122,26,.85)':'rgba(25,194,160,.65)';cx.fill()});if(!RM)requestAnimationFrame(fr)}
+size();fr();addEventListener('resize',size);
+})();
+</script>
+</body>
+</html>
