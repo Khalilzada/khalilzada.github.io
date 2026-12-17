@@ -1,0 +1,27 @@
+backend:
+  name: github
+  repo: Khalilzada/khalilzada.github.io
+  branch: main
+
+site_url: https://khalilzada.github.io
+media_folder: images
+public_folder: /images
+
+collections:
+  - name: blog
+    label: Blog Posts
+    label_singular: Blog Post
+    file: blog-posts.json
+    identifier_field: title
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: date, label: Date, widget: datetime, time_format: false }
+      - { name: category, label: Category, widget: string, hint: "e.g. Engineering, Energy, Career, Life on Site" }
+      - { name: cover, label: Cover picture, widget: image, required: false }
+      - { name: summary, label: Short summary (shown on the card), widget: text }
+      - { name: content, label: Text, widget: markdown }
+      - { name: gallery, label: Photo gallery (optional), widget: image, multiple: true, required: false }
+      - { name: tags, label: Tags, widget: list, required: false }
+      - { name: icon, label: Icon (emoji, used when there is no cover), widget: string, required: false, default: "📝" }
+      - { name: pinned, label: Keep this post first, widget: boolean, default: false, required: false }
+      - { name: published, label: Published (untick to hide), widget: boolean, default: true, required: false }
