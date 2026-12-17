@@ -1,0 +1,15 @@
+[
+  {
+    "title": "Bernoulli's principle, simply explained",
+    "date": "2026-12-17",
+    "category": "Engineering",
+    "cover": "/images/Designer.jpg",
+    "summary": "Why fluid speeds up and loses pressure in a narrow pipe, and why it matters for valves, flowmeters and pumps.",
+    "content": "Imagine water flowing through a pipe that suddenly gets narrower. The same amount of water must pass every second, so in the narrow part it has to move faster. Here is the interesting part: where the water moves faster, its pressure drops. That is Bernoulli's principle.\n\n\\## The idea in one sentence\n\nA flowing fluid carries energy in three forms: pressure, speed and height. If no energy is lost, the total stays the same. So when speed goes up, pressure must go down.\n\n\\> P + ½ρv² + ρgh = constant (along a streamline)\n\n\\## Where engineers meet it every day\n\n\\- \\*\\*Flowmeters:\\*\\* Venturi and orifice meters measure the pressure difference between the wide and narrow section to calculate flow rate.\n\n\\- \\*\\*Control valves:\\*\\* inside the valve the flow squeezes through a small opening, speeds up and the pressure falls. If it falls below the vapour pressure, bubbles form and collapse. This is cavitation, and it can destroy valve trims.\n\n\\- \\*\\*Pumps:\\*\\* low pressure at the pump inlet causes the same problem, which is why we check NPSH.\n\n\\## Keep in mind\n\nThe simple form assumes no friction, steady flow and a liquid that does not compress. Real pipes have friction losses, so engineers add them to the calculation. Still, this one idea explains a surprising amount of what happens in every process plant.",
+    "gallery": [],
+    "tags": [],
+    "icon": "📝",
+    "pinned": true,
+    "published": true
+  }
+]
